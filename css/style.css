@@ -1,0 +1,67 @@
+*{
+  box-sizing: border-box;
+  text-align: center;
+}
+
+body{
+  background-color: black;
+  color:white;
+}
+
+
+h2{
+  text-align: center;
+  margin: 1em 0;
+  font-size: 3rem;
+}
+
+h1{
+  text-align: center;
+  margin: 1em 0;
+  font-size: 4rem;
+}
+
+.words{
+  margin: 0 auto;
+  list-style: none;
+  padding: 0;
+}
+.words li{
+  text-align: center;
+  height: 90px;
+  border: 3px solid red;
+  border-radius: 10px;
+  padding-top: 20px;
+  margin-bottom: 20px;
+  width:20rem;
+font-size: 40px;
+}
+
+.pics{
+  list-style: none;
+  text-align: center;
+}
+
+.pics li img{
+height:400px;
+margin: 0 auto;
+display: block;
+}
+
+img{
+  width: 800px;
+
+}
+
+ul{
+  display: flex;
+  justify-content: center;
+  gap:2rem;
+}
+
+@media screen and (max-width: 1770px){
+  ul{
+   flex-direction: column; 
+   align-items: center;
+  }
+}
